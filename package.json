@@ -1,0 +1,57 @@
+{
+  "name": "unicom-link-workbench",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "联通智链 · Windows 本机方案与核价工作台",
+  "engines": {
+    "node": ">=24.14 <25"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "start": "node --disable-warning=ExperimentalWarning dist/service.cjs",
+    "test": "node --disable-warning=ExperimentalWarning --import tsx --test tests/*.test.ts",
+    "demo": "node scripts/samples.mjs",
+    "geo": "node scripts/geo.mjs",
+    "package": "node scripts/package.mjs",
+    "e2e": "node tests/browser.mjs",
+    "test:accessibility": "node --import tsx tests/accessibility.mjs",
+    "format": "prettier --write core server frontend scripts tests tsconfig.json package.json",
+    "validate": "npm run typecheck && npm test && npm run build && npm run test:accessibility && npm run e2e",
+    "preview:record": "node --import tsx scripts/preview.mjs",
+    "build:site": "node site/build.mjs",
+    "test:site": "node site/test.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "5.3.2",
+    "@pdf-lib/fontkit": "1.1.1",
+    "@xmldom/xmldom": "0.9.12",
+    "fflate": "0.8.4",
+    "lucide-react": "1.96.0",
+    "pdf-lib": "1.17.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "axe-core": "4.14.1",
+    "esbuild": "0.28.2",
+    "opencc-js": "1.4.2",
+    "playwright-core": "1.66.1",
+    "pngjs": "7.0.0",
+    "prettier": "3.10.3",
+    "taiwan-atlas": "2021.9.20",
+    "topojson-client": "3.1.0",
+    "tsx": "4.23.16",
+    "typescript": "5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/2296033235/unicom-link.git"
+  },
+  "homepage": "https://2296033235.github.io/unicom-link/"
+}

@@ -1,0 +1,182 @@
+@font-face {
+  font-family: Manrope;
+  src: url(/type.woff2);
+  font-weight: 200 800;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f5f7fa;
+  font:
+    14px Manrope,
+    'PingFang SC',
+    'Microsoft YaHei',
+    sans-serif;
+  color: #1a2330;
+  font-variant-numeric: tabular-nums;
+}
+main {
+  max-width: 1180px;
+  margin: auto;
+  padding: 0 30px 40px;
+}
+header,
+header div,
+button,
+.summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+header {
+  height: 78px;
+  font-size: 19px;
+  font-weight: 700;
+  justify-content: space-between;
+}
+img {
+  width: 35px;
+}
+button {
+  border: none;
+  background: #fff;
+  box-shadow: 0 2px 8px #1424420b;
+  color: #29334a;
+  border-radius: 11px;
+  padding: 11px 17px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 14px;
+}
+button svg {
+  width: 17px;
+  height: 17px;
+}
+section {
+  background: white;
+  border-radius: 24px;
+  padding: 39px;
+  box-shadow: 0 8px 30px #1d344808;
+}
+p {
+  margin: 0;
+  color: #6b7686;
+  font-size: 13px;
+  line-height: 1.65;
+}
+h1 {
+  font-size: 28px;
+  margin: 10px 0 26px;
+}
+.summary {
+  gap: 55px;
+  margin-bottom: 28px;
+  padding: 20px 24px;
+  background: #f5f7fa;
+  border-radius: 16px;
+  flex-wrap: wrap;
+}
+.summary strong {
+  font-size: 23px;
+  font-weight: 650;
+}
+.summary b {
+  font-size: 30px;
+  color: #de0827;
+}
+.scroll {
+  overflow: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  text-align: left;
+}
+th {
+  color: #697587;
+  font-weight: 500;
+}
+td,
+th {
+  padding: 13px 8px;
+  white-space: nowrap;
+  border-bottom: 1px solid #e9edf2;
+}
+td:nth-child(-n + 2) {
+  white-space: normal;
+  min-width: 100px;
+}
+td:nth-last-child(-n + 3),
+th:nth-last-child(-n + 3) {
+  text-align: right;
+}
+td:last-child {
+  font-weight: 670;
+}
+.note {
+  margin-top: 23px;
+}
+@media (max-width: 720px) {
+  main {
+    padding: 0 11px;
+  }
+  section {
+    padding: 17px;
+  }
+  .summary {
+    gap: 16px;
+    padding: 15px;
+  }
+  .summary b {
+    font-size: 23px;
+  }
+  .summary strong {
+    font-size: 17px;
+  }
+  h1 {
+    font-size: 23px;
+  }
+}
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 14mm;
+  }
+  body {
+    background: white;
+  }
+  main,
+  section {
+    padding: 0;
+    box-shadow: none;
+  }
+  header {
+    height: 45px;
+  }
+  button {
+    display: none;
+  }
+  table {
+    font-size: 11px;
+  }
+  .scroll {
+    overflow: visible;
+  }
+  tr {
+    break-inside: avoid;
+  }
+  td,
+  th {
+    padding: 8px 5px;
+  }
+  .summary {
+    margin: 10px 0;
+    padding: 10px;
+  }
+  h1 {
+    margin: 6px 0;
+  }
+}
