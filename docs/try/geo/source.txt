@@ -1,0 +1,3 @@
+DataV.GeoAtlas · 高德开放平台 2021.05 数据，仅供学习交流，不作测绘、导航和计价依据。内测前须确认授权并替换为经批准的底图。https://datav.aliyun.com/portal/school/atlas/area_selector
+[34,383,3198]
+台湾省下级定位参考 taiwan-atlas 2021.9.20 乡镇市区界线。TW- 前缀为应用位置索引，非业务区号。详见 licenses。https://github.com/dkaoster/taiwan-atlas

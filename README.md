@@ -1,6 +1,12 @@
 # 联通智链 · 政企网络方案与智能报价
 
-![联通智链作品封面](docs/assets/cover.png)
+**[播放 1 分 44 秒演示](https://2296033235.github.io/unicom-link/)**　·　**[在线试算](https://2296033235.github.io/unicom-link/try/)**　·　[下载 Windows x64 离线版](https://github.com/2296033235/unicom-link/releases/download/v1.0.0/unicom-link-windows-x64.zip)　·　[全部文件](https://github.com/2296033235/unicom-link/releases/tag/v1.0.0)
+
+[![点击封面观看联通智链演示](docs/assets/cover.png)](https://2296033235.github.io/unicom-link/)
+
+[高清男声版 MP4](https://github.com/2296033235/unicom-link/releases/download/v1.0.0/unicom-link-demo-zh.mp4)　·　[作品封面原图](docs/assets/cover.png)　·　[中文字幕](docs/assets/subtitles-zh.srt)
+
+影片由 DaVinci Resolve 剪辑，采用 3D 动画、工作台实录、普通话合成男声和片内中文字幕。网页用同一套定价规则重现片中的方案，输入仅在浏览器内处理，刷新即可还原。
 
 > “带宽提上去，一年得多花多少钱？”  
 > 在同一张地图上选出要改的线路，核对年费差额，再把方案压进客户的预算。
@@ -13,7 +19,7 @@
 | --- | --- | ---: |
 | 现有方案一年多少钱？ | 查看郑州总部和各地分支，核对 11 项拟建服务，4 项已有服务另列 | ¥511,632 |
 | 只给部分主线提速呢？ | 将接入郑州总部的 20M 主线升至 100M，许昌除外，备线保持不变 | ¥683,496 |
-| 年预算收紧到 41 万呢？ | 回到原方案，保护总部出口和备线，比选可行组合 | 逐条显示节省金额 |
+| 年预算收紧到 41 万呢？ | 回到原方案，保护总部出口和备线，比选可行组合 | ¥408,960，低于预算 ¥1,040 |
 
 从需求导入到交付，工作台支持 Excel 与 Word 解析、地图选线、按条件调档、预算试算、审单、模拟核准和客户版导出。
 
@@ -38,6 +44,10 @@ npm start
 - `npm run package` 在构建完成后生成离线包。打包脚本校验官方 Windows x64 Node.js 24.21.0 运行时，可通过 `LINK_RUNTIME` 指定对应文件。
 
 ![虚构方案的地图与核价工作台](docs/evidence/01-workspace.png)
+
+## 网页体验
+
+静态展页位于 `docs/`，交互试算源码位于 `site/`，地图、核价和预算逻辑与桌面版共用。运行 `npm run build:site` 生成试算页。运行 `npm run test:site` 会启动临时本机服务，用 Edge 检查电脑与手机尺寸下的播放、章节跳转和试算。不需要录入客户信息，网页不提供导入或审批。
 
 ## 阅读与边界
 

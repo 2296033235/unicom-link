@@ -91,7 +91,11 @@ function Head({ d }: { d: Desk }) {
           <History />
         </Icon>
         <div className="sep" />
-        <button className="portrait" aria-label="账户与设置" onClick={() => d.open('account')}>
+        <button
+          className="portrait"
+          aria-label={roles[viewer.role] + '，账户与设置'}
+          onClick={() => d.open('account')}
+        >
           <span>{roles[viewer.role][0]}</span>
           <ChevronDown />
         </button>
@@ -214,12 +218,10 @@ function Sidebar({ d }: { d: Desk }) {
       set(d.line.layer)
       search('')
       setTimeout(() => {
-        document
-          .querySelector('.line-box.sel')
-          ?.scrollIntoView({
-            block: 'nearest',
-            behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
-          })
+        document.querySelector('.line-box.sel')?.scrollIntoView({
+          block: 'nearest',
+          behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
+        })
       }, 70)
     }
   }, [selected, d.line?.layer])
@@ -239,7 +241,7 @@ function Sidebar({ d }: { d: Desk }) {
           <div className="row between">
             <button
               className="project-name"
-              aria-label="切换或新建项目"
+              aria-label={p.draft.name + '，切换或新建项目'}
               title="切换或新建项目"
               onClick={() => d.open('project')}
             >

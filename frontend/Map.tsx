@@ -45,7 +45,22 @@ async function getDistricts(id: string) {
   }
   return inFlight.get(id)!
 }
-type MapDesk = Pick<Desk,'p'|'atlas'|'selected'|'setSelected'|'popup'|'setPopup'|'jump'|'select'|'preview'|'canEdit'|'calc'|'open'|'add'>
+type MapDesk = Pick<
+  Desk,
+  | 'p'
+  | 'atlas'
+  | 'selected'
+  | 'setSelected'
+  | 'popup'
+  | 'setPopup'
+  | 'jump'
+  | 'select'
+  | 'preview'
+  | 'canEdit'
+  | 'calc'
+  | 'open'
+  | 'add'
+>
 export function NetworkMap({ d }: { d: MapDesk }) {
   const { atlas, selected, jump } = d
   const [layers, setLayers] = useState<Layer>({ plan: true, existing: true, labels: true, terrain: true })
@@ -456,7 +471,12 @@ export function NetworkMap({ d }: { d: MapDesk }) {
             <Globe2 />
             <span>全国</span>
           </button>
-          <button className={'map-tool glass ' + (menu ? 'active' : '')} onClick={() => setMenu(!menu)}>
+          <button
+            className={'map-tool glass ' + (menu ? 'active' : '')}
+            aria-label="图层"
+            aria-expanded={menu}
+            onClick={() => setMenu(!menu)}
+          >
             <Layers />
             <span>图层</span>
             <ChevronDown />

@@ -578,4 +578,3 @@ export function pick(scene: Scene, c: Camera, x: number, y: number, ctx: C, area
     ctx.restore()
   }
 }
-

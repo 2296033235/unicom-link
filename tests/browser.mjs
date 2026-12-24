@@ -276,7 +276,7 @@ async function excelFlow() {
 }
 async function maps() {
   await click('方案设计')
-  await click('切换或新建项目')
+  await p.getByRole('button', { name: /，切换或新建项目$/ }).click()
   await click('新建方案')
   await p.locator('.menu-list button').filter({ hasText: '百线压力样例' }).click()
   await click('创建方案')
@@ -433,7 +433,7 @@ try {
 }
 
 async function extended() {
-  await click('切换或新建项目')
+  await p.getByRole('button', { name: /，切换或新建项目$/ }).click()
   await click('新建方案')
   await p.locator('dialog input').first().fill('青禾快运 · 试算')
   await click('创建方案')
@@ -564,7 +564,7 @@ async function extended() {
   await click('报价明细')
   assert.match(await full(), /待询价/)
   await click('方案设计')
-  await click('切换或新建项目')
+  await p.getByRole('button', { name: /，切换或新建项目$/ }).click()
   await p.locator('.projects button').filter({ hasText: '星瀚科技' }).first().click()
   await p.locator('dialog').waitFor({ state: 'hidden' })
   await settled()
